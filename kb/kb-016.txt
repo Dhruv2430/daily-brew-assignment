@@ -1,0 +1,3 @@
+id: kb-016
+topic: subscription
+text: Daily Brew offers a monthly subscription plan for 12-pack and 24-pack cold brew boxes with a 20% recurring discount and free priority delivery. Subscriptions can be paused or cancelled anytime from the account dashboard.

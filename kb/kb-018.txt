@@ -1,0 +1,3 @@
+id: kb-018
+topic: support-hours
+text: Daily Brew customer support is available Monday to Saturday from 9:00 AM to 7:00 PM IST via WhatsApp and support@dailybrew.in. Queries sent on Sunday are answered on Monday morning.

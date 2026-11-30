@@ -1,0 +1,3 @@
+id: kb-014
+topic: dietary-allergens
+text: All Daily Brew black cold brews, coffee beans, and instant coffees are 100% vegan, gluten-free, sugar-free, and dairy-free. Our Hazelnut Cold Brew uses natural nut flavoring, so customers with severe nut allergies should avoid it.

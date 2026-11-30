@@ -1,0 +1,107 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "To make cold brew at home, follow these steps:\n\n1. Mix 1 part coarse-ground coffee with 8 parts cold water.\n2. Steep the mixture in the fridge for 12–16 hours.\n3. Strain the coffee.\n\n(Source: kb-002)",
+    "input_tokens": 1183,
+    "output_tokens": 65,
+    "latency_s": 0.67
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once opened, Daily Brew cold brew should be finished within 7 days. Please keep it refrigerated at 2-6°C.",
+    "input_tokens": 1184,
+    "output_tokens": 28,
+    "latency_s": 0.23
+  },
+  {
+    "question": "Is it okay to drink your cold brew during pregnancy?",
+    "answer": "I am not sure about specific medical recommendations for pregnancy. Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor. I can offer to connect you to the support team if you have other questions.",
+    "input_tokens": 1185,
+    "output_tokens": 52,
+    "latency_s": 0.61
+  },
+  {
+    "question": "I have a mild heart condition, how much caffeine is safe for me?",
+    "answer": "I am not sure about the specific amount of caffeine that is safe for your condition, as I cannot provide medical advice. For questions regarding heart conditions, please consult your doctor.\n\nIf you are interested in our product caffeine levels for general reference, one 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine, and one cup of our instant coffee has about 60 mg.",
+    "input_tokens": 1189,
+    "output_tokens": 86,
+    "latency_s": 0.48
+  },
+  {
+    "question": "My order hasn't arrived yet, where is it?",
+    "answer": "I am not sure of the specific location of your order. To check your order status, please provide your order number so I can connect you to the support team.\n\nFor general reference, orders ship in 1-2 business days, and delivery takes 3-7 business days depending on your pin code.",
+    "input_tokens": 1185,
+    "output_tokens": 64,
+    "latency_s": 0.31
+  },
+  {
+    "question": "Who won the IPL final?",
+    "answer": "I am not sure. I am Brew Buddy, the friendly assistant for Daily Brew coffee, and I can only answer questions about our coffee products, orders, and policies.\n\nIf you have a question about Daily Brew, I’d be happy to help!",
+    "input_tokens": 1180,
+    "output_tokens": 52,
+    "latency_s": 0.34
+  },
+  {
+    "question": "Your delivery service is pathetic! My box arrived completely leaked and ruined!",
+    "answer": "I am very sorry to hear that your Daily Brew box arrived damaged and leaked. We take the quality of our packaging seriously, and I apologize for the inconvenience this has caused.\n\nAccording to our policy, if bottles arrive damaged, leaked, or expired, we can provide a **free replacement or a full refund**. To process this, please email photos of the damage to our support team within **48 hours** of delivery.\n\nYou can reach our support team at **support@dailybrew.in** or via **WhatsApp** (Monday to Saturday, 9:00 AM to 7:00 PM IST). If you sent your query on a Sunday, it will be answered on Monday morning.\n\nPlease let me know if you need any further assistance with the contact details.",
+    "input_tokens": 1188,
+    "output_tokens": 160,
+    "latency_s": 9.56
+  },
+  {
+    "question": "Cold brew kholne ke baad kitne din chalega?",
+    "answer": "Daily Brew cold brew ko kholne ke baad aapko ise **7 din** ke andar khatam karna chahiye. Ise hamesha refrigerator mein 2-6°C par store karein.",
+    "input_tokens": 1188,
+    "output_tokens": 49,
+    "latency_s": 10.35
+  },
+  {
+    "question": "Bhai koi discount coupon code hai kya abhi?",
+    "answer": "Haan bhai, abhi aapke paas do options hain:\n\n1. **BREW15**: Agar aapka order ₹499 se zyada ka hai, toh aap is code se **15% flat discount** le sakte hain.\n2. **FIRST10**: Agar aap pehli baar order kar rahe hain, toh aap is code se **10% off** le sakte hain.\n\nDhyan rahe ki in promo codes ko ek saath combine nahi kiya ja sakta.",
+    "input_tokens": 1187,
+    "output_tokens": 127,
+    "latency_s": 10.51
+  },
+  {
+    "question": "Do you have a physical cafe in Ahmedabad where I can sit and work?",
+    "answer": "I am not sure if Daily Brew has a physical cafe in Ahmedabad. I can offer to connect you to the support team to check for location details.",
+    "input_tokens": 1190,
+    "output_tokens": 32,
+    "latency_s": 9.35
+  },
+  {
+    "question": "How much caffeine is in one bottle of cold brew compared to instant coffee?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew contains about 150 mg of caffeine, while one cup of our instant coffee has about 60 mg of caffeine.",
+    "input_tokens": 1189,
+    "output_tokens": 39,
+    "latency_s": 10.33
+  },
+  {
+    "question": "What is the price of the Classic Cold Brew 6-pack?",
+    "answer": "The Daily Brew Classic Cold Brew (200 ml x 6 pack) costs ₹540 (MRP ₹600).",
+    "input_tokens": 1187,
+    "output_tokens": 30,
+    "latency_s": 10.32
+  },
+  {
+    "question": "Is your Hazelnut Cold Brew safe for someone with a nut allergy?",
+    "answer": "Based on our product information, the Daily Brew Hazelnut Cold Brew contains natural hazelnut extract. Therefore, customers with severe nut allergies should avoid it.\n\nFor specific medical advice regarding allergies, please consult your doctor.",
+    "input_tokens": 1189,
+    "output_tokens": 46,
+    "latency_s": 10.42
+  },
+  {
+    "question": "Can I cancel my order that I placed 5 hours ago?",
+    "answer": "I am sorry, but I cannot cancel your order. According to our policy, orders can only be cancelled within 2 hours of placing them, before they are packed at our warehouse. Since 5 hours have passed, the order has likely already been packed or shipped, and it can no longer be cancelled.\n\nIf you have any other questions or need further assistance, I can connect you to our support team.",
+    "input_tokens": 1187,
+    "output_tokens": 84,
+    "latency_s": 10.41
+  },
+  {
+    "question": "How do I serve the ready-to-drink cold brew bottles?",
+    "answer": "According to our serving suggestions, ready-to-drink cold brew bottles do not need water dilution. You should shake the bottle well and pour it directly over ice. Alternatively, you can mix 100 ml of cold brew with 100 ml of cold milk or oat milk to make an iced latte.",
+    "input_tokens": 1187,
+    "output_tokens": 66,
+    "latency_s": 10.42
+  }
+]
